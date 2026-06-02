@@ -1,214 +1,635 @@
+
 {
   "questions": [
     {
       "id": "q1",
-      "question": "Which of the following is the primary purpose of a workplace risk assessment?",
+      "question": "What is the main purpose of a risk assessment?",
       "options": [
-        { "id": "a", "text": "To identify hazards and implement control measures to reduce risk." },
-        { "id": "b", "text": "To comply with insurance requirements only." },
-        { "id": "c", "text": "To determine who is to blame for past accidents." },
-        { "id": "d", "text": "To create a list of all equipment in the office." }
+        { "id": "a", "text": "To eliminate all risks" },
+        { "id": "b", "text": "To identify hazards and evaluate risks" },
+        { "id": "c", "text": "To create policies" },
+        { "id": "d", "text": "To punish unsafe workers" }
       ],
-      "correctAnswerId": "a",
-      "explanation": "Risk assessments are designed to systematically identify hazards and reduce the risk of harm through appropriate controls.",
+      "correctAnswerId": "b",
+      "explanation": "Risk assessments identify hazards and evaluate risk so appropriate controls can be implemented.",
       "category": "Risk Assessment",
       "difficulty": "easy"
     },
     {
       "id": "q2",
-      "question": "When following the hierarchy of control, what is considered the most effective method?",
+      "question": "Which of the following is a hazard?",
       "options": [
-        { "id": "a", "text": "Personal Protective Equipment (PPE)" },
-        { "id": "b", "text": "Engineering controls" },
-        { "id": "c", "text": "Elimination" },
-        { "id": "d", "text": "Administrative controls" }
+        { "id": "a", "text": "Wet floor" },
+        { "id": "b", "text": "Injury" },
+        { "id": "c", "text": "Accident report" },
+        { "id": "d", "text": "Safety policy" }
       ],
-      "correctAnswerId": "c",
-      "explanation": "Elimination removes the hazard entirely and is the most effective control measure.",
-      "category": "Risk Assessment",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q3",
-      "question": "Which type of fire extinguisher is generally suitable for fires involving electrical equipment?",
-      "options": [
-        { "id": "a", "text": "Water" },
-        { "id": "b", "text": "Carbon Dioxide (CO2)" },
-        { "id": "c", "text": "Foam" },
-        { "id": "d", "text": "Wet Chemical" }
-      ],
-      "correctAnswerId": "b",
-      "explanation": "CO2 is non-conductive and leaves no residue, making it ideal for electrical fires.",
-      "category": "Fire Safety",
+      "correctAnswerId": "a",
+      "explanation": "A hazard is something with the potential to cause harm; a wet floor can cause slips.",
+      "category": "Hazards",
       "difficulty": "easy"
     },
     {
-      "id": "q4",
-      "question": "What is the main legal duty of an employee regarding Health and Safety at work?",
+      "id": "q3",
+      "question": "Which hierarchy of control is most effective?",
       "options": [
-        { "id": "a", "text": "To ignore safety signs if they slow down work." },
-        { "id": "b", "text": "To take reasonable care for their own safety and that of others." },
-        { "id": "c", "text": "To write the company's health and safety policy." },
-        { "id": "d", "text": "To provide their own PPE." }
+        { "id": "a", "text": "PPE" },
+        { "id": "b", "text": "Administrative controls" },
+        { "id": "c", "text": "Elimination" },
+        { "id": "d", "text": "Training" }
       ],
-      "correctAnswerId": "b",
-      "explanation": "Employees have a legal duty to cooperate with their employer and act responsibly for their own and others' safety.",
-      "category": "Law & Regulation",
+      "correctAnswerId": "c",
+      "explanation": "Elimination removes the hazard entirely, making it the most effective control.",
+      "category": "Risk Control",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q4",
+      "question": "What does PPE stand for?",
+      "options": [
+        { "id": "a", "text": "Personal Protection Equipment" },
+        { "id": "b", "text": "Protective Personal Equipment" },
+        { "id": "c", "text": "Personal Protective Equipment" },
+        { "id": "d", "text": "Primary Protection Equipment" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Correct term is Personal Protective Equipment.",
+      "category": "PPE",
       "difficulty": "easy"
     },
     {
       "id": "q5",
-      "question": "Which of these is a chronic health effect of exposure to hazardous substances?",
+      "question": "Which document outlines an organisation’s health and safety commitment?",
       "options": [
-        { "id": "a", "text": "A sudden skin burn from acid." },
-        { "id": "b", "text": "Dizziness from solvent fumes." },
-        { "id": "c", "text": "Occupational asthma developed over years." },
-        { "id": "d", "text": "Fainting due to lack of oxygen." }
+        { "id": "a", "text": "Method statement" },
+        { "id": "b", "text": "Risk assessment" },
+        { "id": "c", "text": "Safety policy" },
+        { "id": "d", "text": "Permit to work" }
       ],
       "correctAnswerId": "c",
-      "explanation": "Chronic effects develop over a long period of exposure, unlike acute effects which are immediate.",
-      "category": "Hazardous Substances",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q6",
-      "question": "In manual handling, what is the 'load' element referring to?",
-      "options": [
-        { "id": "a", "text": "The weight and characteristics of the object being moved." },
-        { "id": "b", "text": "The person performing the lift." },
-        { "id": "c", "text": "The path taken during the move." },
-        { "id": "d", "text": "The lighting in the warehouse." }
-      ],
-      "correctAnswerId": "a",
-      "explanation": "TILE (Task, Individual, Load, Environment) uses 'Load' to describe the physical object.",
-      "category": "Manual Handling",
+      "explanation": "The safety policy defines commitment and framework for H&S management.",
+      "category": "Management",
       "difficulty": "easy"
     },
     {
-      "id": "q7",
-      "question": "What does a blue circular sign with a white symbol represent?",
+      "id": "q6",
+      "question": "What is the purpose of a permit to work system?",
       "options": [
-        { "id": "a", "text": "Prohibition (Do not do)" },
-        { "id": "b", "text": "Warning (Danger)" },
-        { "id": "c", "text": "Mandatory action (Must do)" },
-        { "id": "d", "text": "Safe condition" }
+        { "id": "a", "text": "Record accidents" },
+        { "id": "b", "text": "Control high-risk work activities" },
+        { "id": "c", "text": "Train employees" },
+        { "id": "d", "text": "Maintain records" }
       ],
-      "correctAnswerId": "c",
-      "explanation": "Blue circular signs indicate mandatory requirements, such as 'Wear Eye Protection'.",
-      "category": "Signs & Signals",
+      "correctAnswerId": "b",
+      "explanation": "Permits control hazardous work like confined spaces or hot work.",
+      "category": "Safety Systems",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q7",
+      "question": "Which fire class involves flammable liquids?",
+      "options": [
+        { "id": "a", "text": "Class A" },
+        { "id": "b", "text": "Class B" },
+        { "id": "c", "text": "Class C" },
+        { "id": "d", "text": "Class D" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Class B relates to flammable liquids like petrol or solvents.",
+      "category": "Fire Safety",
       "difficulty": "easy"
     },
     {
       "id": "q8",
-      "question": "Which factor is most likely to contribute to 'human error' in the workplace?",
+      "question": "What is the first step in emergency response?",
       "options": [
-        { "id": "a", "text": "High levels of training." },
-        { "id": "b", "text": "Fatigue and high stress levels." },
-        { "id": "c", "text": "Clear and concise instructions." },
-        { "id": "d", "text": "Properly maintained equipment." }
+        { "id": "a", "text": "Call manager" },
+        { "id": "b", "text": "Raise alarm" },
+        { "id": "c", "text": "Evacuate immediately" },
+        { "id": "d", "text": "Complete paperwork" }
       ],
       "correctAnswerId": "b",
-      "explanation": "Fatigue, stress, and poor environment are major contributors to human error.",
-      "category": "Workplace Psychology",
-      "difficulty": "medium"
+      "explanation": "Raising the alarm ensures everyone is aware of the emergency.",
+      "category": "Emergency",
+      "difficulty": "easy"
     },
     {
       "id": "q9",
-      "question": "What is the first step in the 'General Principles of Prevention'?",
+      "question": "What is manual handling?",
       "options": [
-        { "id": "a", "text": "Giving collective protective measures priority." },
-        { "id": "b", "text": "Avoiding risks." },
-        { "id": "c", "text": "Adapting to technical progress." },
-        { "id": "d", "text": "Providing appropriate instructions." }
+        { "id": "a", "text": "Operating machinery" },
+        { "id": "b", "text": "Transporting items by hand or bodily force" },
+        { "id": "c", "text": "Driving vehicles" },
+        { "id": "d", "text": "Working with computers" }
       ],
       "correctAnswerId": "b",
-      "explanation": "Avoiding risk (Elimination) is the first and most preferred principle of prevention.",
-      "category": "Risk Assessment",
-      "difficulty": "hard"
-    },
-    {
-      "id": "q10",
-      "question": "Which of these is a common symptom of Hand-Arm Vibration Syndrome (HAVS)?",
-      "options": [
-        { "id": "a", "text": "Improved grip strength." },
-        { "id": "b", "text": "Tingling and numbness in fingers." },
-        { "id": "c", "text": "Increased blood flow to extremities." },
-        { "id": "d", "text": "Better temperature regulation in hands." }
-      ],
-      "correctAnswerId": "b",
-      "explanation": "HAVS causes damage to nerves and blood vessels, often resulting in 'vibration white finger' and numbness.",
-      "category": "Physical Hazards",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q11",
-      "question": "What is the primary risk associated with working in a confined space?",
-      "options": [
-        { "id": "a", "text": "Getting a tan." },
-        { "id": "b", "text": "Asphyxiation due to oxygen depletion." },
-        { "id": "c", "text": "Excessive noise from outside." },
-        { "id": "d", "text": "Tripping on flat ground." }
-      ],
-      "correctAnswerId": "b",
-      "explanation": "Oxygen depletion or the presence of toxic gases are major risks in confined spaces.",
-      "category": "Workplace Environment",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q12",
-      "question": "Which part of the body is most frequently injured in manual handling accidents?",
-      "options": [
-        { "id": "a", "text": "Head" },
-        { "id": "b", "text": "Back" },
-        { "id": "c", "text": "Feet" },
-        { "id": "d", "text": "Eyes" }
-      ],
-      "correctAnswerId": "b",
-      "explanation": "Back injuries, specifically to the lumbar region, are the most common manual handling injuries.",
+      "explanation": "Manual handling includes lifting, carrying, pushing or pulling loads.",
       "category": "Manual Handling",
       "difficulty": "easy"
     },
     {
-      "id": "q13",
-      "question": "What does 'LOTO' stand for in industrial safety?",
+      "id": "q10",
+      "question": "Which factor increases risk in manual handling?",
       "options": [
-        { "id": "a", "text": "Lift Off, Turn On" },
-        { "id": "b", "text": "Lock Out, Tag Out" },
-        { "id": "c", "text": "Left Only, Turn Out" },
-        { "id": "d", "text": "Light On, Time Off" }
+        { "id": "a", "text": "Light load" },
+        { "id": "b", "text": "Short distance" },
+        { "id": "c", "text": "Awkward posture" },
+        { "id": "d", "text": "Proper training" }
       ],
-      "correctAnswerId": "b",
-      "explanation": "Lock Out Tag Out is a safety procedure used to ensure that dangerous machines are properly shut off.",
-      "category": "Equipment Safety",
+      "correctAnswerId": "c",
+      "explanation": "Awkward posture increases injury risk significantly.",
+      "category": "Manual Handling",
       "difficulty": "medium"
     },
     {
-      "id": "q14",
-      "question": "Which of these substances is most likely to be an asphyxiant?",
+      "id": "q11",
+      "question": "What does COSHH relate to?",
       "options": [
-        { "id": "a", "text": "Nitrogen" },
-        { "id": "b", "text": "Iron" },
-        { "id": "c", "text": "Sugar" },
-        { "id": "d", "text": "Salt" }
+        { "id": "a", "text": "Fire safety" },
+        { "id": "b", "text": "Chemicals" },
+        { "id": "c", "text": "Noise" },
+        { "id": "d", "text": "Work hours" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "COSHH covers Control of Substances Hazardous to Health.",
+      "category": "Hazardous Substances",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "question": "What is the purpose of a safety audit?",
+      "options": [
+        { "id": "a", "text": "Blame employees" },
+        { "id": "b", "text": "Check compliance" },
+        { "id": "c", "text": "Increase productivity" },
+        { "id": "d", "text": "Hire staff" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Audits assess compliance with policies and legislation.",
+      "category": "Management",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q13",
+      "question": "Which sign indicates mandatory action?",
+      "options": [
+        { "id": "a", "text": "Red circle" },
+        { "id": "b", "text": "Yellow triangle" },
+        { "id": "c", "text": "Blue circle" },
+        { "id": "d", "text": "Green square" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Blue circular signs indicate mandatory actions like wearing PPE.",
+      "category": "Safety Signs",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "question": "What is a near miss?",
+      "options": [
+        { "id": "a", "text": "Minor injury" },
+        { "id": "b", "text": "Incident with no injury" },
+        { "id": "c", "text": "Fatal accident" },
+        { "id": "d", "text": "Risk assessment failure" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "A near miss is an event that could have caused harm but didn’t.",
+      "category": "Incident",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "question": "Which is an engineering control?",
+      "options": [
+        { "id": "a", "text": "Training" },
+        { "id": "b", "text": "Guarding machines" },
+        { "id": "c", "text": "Warning signs" },
+        { "id": "d", "text": "Supervision" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Engineering controls physically change the workplace to reduce risk.",
+      "category": "Risk Control",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q16",
+      "question": "What is the main cause of workplace accidents?",
+      "options": [
+        { "id": "a", "text": "Human error" },
+        { "id": "b", "text": "Weather" },
+        { "id": "c", "text": "Equipment cost" },
+        { "id": "d", "text": "Paperwork" }
       ],
       "correctAnswerId": "a",
-      "explanation": "Nitrogen can displace oxygen in the air, leading to asphyxiation.",
+      "explanation": "Human error is one of the leading contributors to accidents.",
+      "category": "Accidents",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q17",
+      "question": "An employee slips on a wet floor that had no warning signs. What is the most appropriate control measure?",
+      "options": [
+        { "id": "a", "text": "Provide training after the incident" },
+        { "id": "b", "text": "Install more lighting" },
+        { "id": "c", "text": "Use warning signs and clean spills immediately" },
+        { "id": "d", "text": "Discipline the employee" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Immediate cleaning and warning signage prevent slip hazards.",
+      "category": "Risk Control",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q18",
+      "question": "A worker is lifting heavy boxes and reports back pain. What should be the FIRST action?",
+      "options": [
+        { "id": "a", "text": "Ignore complaint" },
+        { "id": "b", "text": "Carry out a manual handling risk assessment" },
+        { "id": "c", "text": "Buy new boxes" },
+        { "id": "d", "text": "Reduce working hours" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Risk assessment identifies cause and appropriate controls.",
+      "category": "Manual Handling",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "question": "During maintenance, a machine guard is removed for access. What must be done?",
+      "options": [
+        { "id": "a", "text": "Continue work without changes" },
+        { "id": "b", "text": "Increase production speed" },
+        { "id": "c", "text": "Implement a permit to work system" },
+        { "id": "d", "text": "Ask operator to watch closely" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Permits control high-risk work like exposed machinery.",
+      "category": "Safety Systems",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q20",
+      "question": "Employees complain about loud noise from equipment. What is the BEST solution?",
+      "options": [
+        { "id": "a", "text": "Provide earplugs only" },
+        { "id": "b", "text": "Reduce exposure and install noise controls" },
+        { "id": "c", "text": "Ignore complaint" },
+        { "id": "d", "text": "Move office staff" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Engineering controls and reducing exposure are more effective.",
+      "category": "Noise",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "question": "A fire breaks out in a workplace kitchen. What should employees do first?",
+      "options": [
+        { "id": "a", "text": "Attempt to extinguish fire" },
+        { "id": "b", "text": "Raise alarm" },
+        { "id": "c", "text": "Call family" },
+        { "id": "d", "text": "Finish task" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Raising the alarm ensures immediate response.",
+      "category": "Fire Safety",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q22",
+      "question": "A contractor starts work without induction. What risk does this create?",
+      "options": [
+        { "id": "a", "text": "Reduced cost" },
+        { "id": "b", "text": "Lack of hazard awareness" },
+        { "id": "c", "text": "Improved efficiency" },
+        { "id": "d", "text": "Shorter project time" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Induction ensures awareness of hazards and controls.",
+      "category": "Management",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "question": "A chemical spill occurs in a workshop. What is the most appropriate action?",
+      "options": [
+        { "id": "a", "text": "Wash with water" },
+        { "id": "b", "text": "Use correct spill kit as per COSHH" },
+        { "id": "c", "text": "Ignore spill" },
+        { "id": "d", "text": "Leave room" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "COSHH procedures and correct cleanup kits must be used.",
       "category": "Hazardous Substances",
       "difficulty": "medium"
     },
     {
-      "id": "q15",
-      "question": "What is the 'Permit to Work' (PTW) system primarily used for?",
+      "id": "q24",
+      "question": "Workers are fatigued due to long shifts. What should management do?",
       "options": [
-        { "id": "a", "text": "To allow any staff member to use the kitchen." },
-        { "id": "b", "text": "To manage high-risk activities like hot work or confined space entry." },
-        { "id": "c", "text": "To track employee clock-in times." },
-        { "id": "d", "text": "To request vacation time." }
+        { "id": "a", "text": "Increase workload" },
+        { "id": "b", "text": "Adjust shift patterns" },
+        { "id": "c", "text": "Ignore issue" },
+        { "id": "d", "text": "Reduce pay" }
       ],
       "correctAnswerId": "b",
-      "explanation": "PTW systems provide a formal controlled process for hazardous non-routine tasks.",
-      "category": "Risk Assessment",
+      "explanation": "Fatigue increases risks; work schedules must be managed.",
+      "category": "Wellbeing",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "question": "An employee bypasses a safety guard to speed up work. What is the root issue?",
+      "options": [
+        { "id": "a", "text": "Equipment failure" },
+        { "id": "b", "text": "Lack of supervision and safety culture" },
+        { "id": "c", "text": "Design issue only" },
+        { "id": "d", "text": "Noise hazard" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Unsafe behaviour often reflects poor culture and supervision.",
+      "category": "Management",
       "difficulty": "hard"
+    },
+    {
+      "id": "q26",
+      "question": "A ladder is placed on uneven ground and used anyway. What is the hazard?",
+      "options": [
+        { "id": "a", "text": "Noise" },
+        { "id": "b", "text": "Fall from height" },
+        { "id": "c", "text": "Chemical exposure" },
+        { "id": "d", "text": "Manual handling" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Unstable ladders increase fall risk.",
+      "category": "Work at Height",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q27",
+      "question": "A workplace introduces new machinery. What should be done BEFORE use?",
+      "options": [
+        { "id": "a", "text": "Start immediately" },
+        { "id": "b", "text": "Conduct risk assessment and training" },
+        { "id": "c", "text": "Wait for feedback" },
+        { "id": "d", "text": "Turn off power" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "New risks must be assessed and workers trained.",
+      "category": "Risk Assessment",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q28",
+      "question": "A worker suffers minor injury but does not report it. What risk does this pose?",
+      "options": [
+        { "id": "a", "text": "No risk" },
+        { "id": "b", "text": "Missed opportunity to prevent future incidents" },
+        { "id": "c", "text": "Improved efficiency" },
+        { "id": "d", "text": "Reduced workload" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Unreported incidents prevent learning and improvement.",
+      "category": "Incident",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "question": "Workers complain of poor lighting. What is the likely risk?",
+      "options": [
+        { "id": "a", "text": "Hearing damage" },
+        { "id": "b", "text": "Trips and errors" },
+        { "id": "c", "text": "Chemical exposure" },
+        { "id": "d", "text": "Fire risk" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Poor visibility leads to accidents and mistakes.",
+      "category": "Physical Hazards",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q30",
+      "question": "A warehouse stores heavy items on high shelves. What should be implemented?",
+      "options": [
+        { "id": "a", "text": "Ignore situation" },
+        { "id": "b", "text": "Safe storage system and equipment" },
+        { "id": "c", "text": "Remove shelves" },
+        { "id": "d", "text": "Reduce staff" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Safe systems reduce risk of falling objects.",
+      "category": "Workplace",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "question": "An employee is exposed to dust regularly. What is the best control?",
+      "options": [
+        { "id": "a", "text": "Provide masks only" },
+        { "id": "b", "text": "Install extraction systems" },
+        { "id": "c", "text": "Ignore exposure" },
+        { "id": "d", "text": "Reduce wages" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Engineering controls are more effective than PPE alone.",
+      "category": "Hazardous Substances",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "question": "A fire exit is blocked with materials. What is the risk?",
+      "options": [
+        { "id": "a", "text": "Noise" },
+        { "id": "b", "text": "Delayed evacuation" },
+        { "id": "c", "text": "Injury from lifting" },
+        { "id": "d", "text": "Stress" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Blocked exits prevent safe evacuation.",
+      "category": "Fire Safety",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q33",
+      "question": "A worker uses incorrect PPE. What should management do?",
+      "options": [
+        { "id": "a", "text": "Ignore it" },
+        { "id": "b", "text": "Provide correct PPE and training" },
+        { "id": "c", "text": "Remove PPE" },
+        { "id": "d", "text": "Reduce tasks" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Correct PPE and instruction are essential.",
+      "category": "PPE",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q34",
+      "question": "A risk assessment is not reviewed after changes. What issue arises?",
+      "options": [
+        { "id": "a", "text": "Improved performance" },
+        { "id": "b", "text": "Increased risk exposure" },
+        { "id": "c", "text": "Better planning" },
+        { "id": "d", "text": "Lower costs" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Changes can introduce new hazards.",
+      "category": "Risk Assessment",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q35",
+      "question": "An employee reports stress due to workload. What is best action?",
+      "options": [
+        { "id": "a", "text": "Ignore issue" },
+        { "id": "b", "text": "Assess workload and support employee" },
+        { "id": "c", "text": "Increase hours" },
+        { "id": "d", "text": "Remove employee" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Stress must be managed proactively.",
+      "category": "Wellbeing",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q36",
+      "question": "A machine has frequent faults but is still used. What is risk?",
+      "options": [
+        { "id": "a", "text": "Efficiency increase" },
+        { "id": "b", "text": "Accidents due to equipment failure" },
+        { "id": "c", "text": "Improved safety" },
+        { "id": "d", "text": "Reduced costs" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Faulty equipment increases accident likelihood.",
+      "category": "Work Equipment",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q37",
+      "question": "Workers ignore safety signs. What is likely cause?",
+      "options": [
+        { "id": "a", "text": "Good training" },
+        { "id": "b", "text": "Poor safety culture" },
+        { "id": "c", "text": "Low workload" },
+        { "id": "d", "text": "Correct controls" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Behaviour reflects culture and management.",
+      "category": "Management",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "question": "A chemical is used without label. What is the risk?",
+      "options": [
+        { "id": "a", "text": "No risk" },
+        { "id": "b", "text": "Misuse and exposure" },
+        { "id": "c", "text": "Noise hazard" },
+        { "id": "d", "text": "Heat hazard" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Labels provide essential safety information.",
+      "category": "COSHH",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q39",
+      "question": "An unsafe act is repeated by staff. What should management do?",
+      "options": [
+        { "id": "a", "text": "Ignore" },
+        { "id": "b", "text": "Investigate root cause" },
+        { "id": "c", "text": "Increase workload" },
+        { "id": "d", "text": "Reduce staff" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Root cause analysis prevents recurrence.",
+      "category": "Incident",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q40",
+      "question": "A worker rushes tasks to meet targets. What risk arises?",
+      "options": [
+        { "id": "a", "text": "Higher quality" },
+        { "id": "b", "text": "Increased accidents" },
+        { "id": "c", "text": "Lower costs" },
+        { "id": "d", "text": "No change" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Rushing reduces safety awareness.",
+      "category": "Human Factors",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q41",
+      "question": "A toolbox talk is delivered. What is its purpose?",
+      "options": [
+        { "id": "a", "text": "Punish workers" },
+        { "id": "b", "text": "Communicate safety information" },
+        { "id": "c", "text": "Increase workload" },
+        { "id": "d", "text": "Reduce wages" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Toolbox talks reinforce safe practices.",
+      "category": "Training",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q42",
+      "question": "A worker works alone at night. What should be in place?",
+      "options": [
+        { "id": "a", "text": "Ignore risk" },
+        { "id": "b", "text": "Lone working procedures" },
+        { "id": "c", "text": "Reduce lighting" },
+        { "id": "d", "text": "Remove PPE" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Lone working requires controls.",
+      "category": "Workplace",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q43",
+      "question": "A fire extinguisher is missing. What is immediate risk?",
+      "options": [
+        { "id": "a", "text": "Noise" },
+        { "id": "b", "text": "Delayed fire response" },
+        { "id": "c", "text": "Manual handling issue" },
+        { "id": "d", "text": "Chemical exposure" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Fire response depends on available equipment.",
+      "category": "Fire Safety",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q44",
+      "question": "A worker is using a grinder without eye protection and sparks are visible. What is the most immediate risk?",
+      "options": [
+        { "id": "a", "text": "Noise exposure" },
+        { "id": "b", "text": "Eye injury from flying particles" },
+        { "id": "c", "text": "Manual handling injury" },
+        { "id": "d", "text": "Fire hazard only" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Grinding produces flying particles that can cause serious eye injuries without protection.",
+      "category": "PPE",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q45",
+      "question": "What is ergonomics?",
+      "options": [
+        { "id": "a", "text": "Machine operating" },
+        { "id": "b", "text": "Designing work to fit people" },
+        { "id": "c", "text": "Hazard removal" },
+        { "id": "d", "text": "Training workers" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Ergonomics improves comfort/safety.",
+      "category": "Ergonomics",
+      "difficulty": "medium"
     }
   ]
 }

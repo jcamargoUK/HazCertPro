@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which of the following is the primary purpose of a workplace risk assessment?",
+      "options": [
+        { "id": "a", "text": "To identify hazards and implement control measures to reduce risk." },
+        { "id": "b", "text": "To comply with insurance requirements only." },
+        { "id": "c", "text": "To determine who is to blame for past accidents." },
+        { "id": "d", "text": "To create a list of all equipment in the office." }
+      ],
+      "correctAnswerId": "a",
+      "explanation": "Risk assessments are designed to systematically identify hazards and reduce the risk of harm through appropriate controls.",
+      "category": "Risk Assessment",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q2",
+      "question": "When following the hierarchy of control, what is considered the most effective method?",
+      "options": [
+        { "id": "a", "text": "Personal Protective Equipment (PPE)" },
+        { "id": "b", "text": "Engineering controls" },
+        { "id": "c", "text": "Elimination" },
+        { "id": "d", "text": "Administrative controls" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Elimination removes the hazard entirely and is the most effective control measure.",
+      "category": "Risk Assessment",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q3",
+      "question": "Which type of fire extinguisher is generally suitable for fires involving electrical equipment?",
+      "options": [
+        { "id": "a", "text": "Water" },
+        { "id": "b", "text": "Carbon Dioxide (CO2)" },
+        { "id": "c", "text": "Foam" },
+        { "id": "d", "text": "Wet Chemical" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "CO2 is non-conductive and leaves no residue, making it ideal for electrical fires.",
+      "category": "Fire Safety",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q4",
+      "question": "What is the main legal duty of an employee regarding Health and Safety at work?",
+      "options": [
+        { "id": "a", "text": "To ignore safety signs if they slow down work." },
+        { "id": "b", "text": "To take reasonable care for their own safety and that of others." },
+        { "id": "c", "text": "To write the company's health and safety policy." },
+        { "id": "d", "text": "To provide their own PPE." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Employees have a legal duty to cooperate with their employer and act responsibly for their own and others' safety.",
+      "category": "Law & Regulation",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q5",
+      "question": "Which of these is a chronic health effect of exposure to hazardous substances?",
+      "options": [
+        { "id": "a", "text": "A sudden skin burn from acid." },
+        { "id": "b", "text": "Dizziness from solvent fumes." },
+        { "id": "c", "text": "Occupational asthma developed over years." },
+        { "id": "d", "text": "Fainting due to lack of oxygen." }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Chronic effects develop over a long period of exposure, unlike acute effects which are immediate.",
+      "category": "Hazardous Substances",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q6",
+      "question": "In manual handling, what is the 'load' element referring to?",
+      "options": [
+        { "id": "a", "text": "The weight and characteristics of the object being moved." },
+        { "id": "b", "text": "The person performing the lift." },
+        { "id": "c", "text": "The path taken during the move." },
+        { "id": "d", "text": "The lighting in the warehouse." }
+      ],
+      "correctAnswerId": "a",
+      "explanation": "TILE (Task, Individual, Load, Environment) uses 'Load' to describe the physical object.",
+      "category": "Manual Handling",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q7",
+      "question": "What does a blue circular sign with a white symbol represent?",
+      "options": [
+        { "id": "a", "text": "Prohibition (Do not do)" },
+        { "id": "b", "text": "Warning (Danger)" },
+        { "id": "c", "text": "Mandatory action (Must do)" },
+        { "id": "d", "text": "Safe condition" }
+      ],
+      "correctAnswerId": "c",
+      "explanation": "Blue circular signs indicate mandatory requirements, such as 'Wear Eye Protection'.",
+      "category": "Signs & Signals",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q8",
+      "question": "Which factor is most likely to contribute to 'human error' in the workplace?",
+      "options": [
+        { "id": "a", "text": "High levels of training." },
+        { "id": "b", "text": "Fatigue and high stress levels." },
+        { "id": "c", "text": "Clear and concise instructions." },
+        { "id": "d", "text": "Properly maintained equipment." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Fatigue, stress, and poor environment are major contributors to human error.",
+      "category": "Workplace Psychology",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q9",
+      "question": "What is the first step in the 'General Principles of Prevention'?",
+      "options": [
+        { "id": "a", "text": "Giving collective protective measures priority." },
+        { "id": "b", "text": "Avoiding risks." },
+        { "id": "c", "text": "Adapting to technical progress." },
+        { "id": "d", "text": "Providing appropriate instructions." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Avoiding risk (Elimination) is the first and most preferred principle of prevention.",
+      "category": "Risk Assessment",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q10",
+      "question": "Which of these is a common symptom of Hand-Arm Vibration Syndrome (HAVS)?",
+      "options": [
+        { "id": "a", "text": "Improved grip strength." },
+        { "id": "b", "text": "Tingling and numbness in fingers." },
+        { "id": "c", "text": "Increased blood flow to extremities." },
+        { "id": "d", "text": "Better temperature regulation in hands." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "HAVS causes damage to nerves and blood vessels, often resulting in 'vibration white finger' and numbness.",
+      "category": "Physical Hazards",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q11",
+      "question": "What is the primary risk associated with working in a confined space?",
+      "options": [
+        { "id": "a", "text": "Getting a tan." },
+        { "id": "b", "text": "Asphyxiation due to oxygen depletion." },
+        { "id": "c", "text": "Excessive noise from outside." },
+        { "id": "d", "text": "Tripping on flat ground." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Oxygen depletion or the presence of toxic gases are major risks in confined spaces.",
+      "category": "Workplace Environment",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q12",
+      "question": "Which part of the body is most frequently injured in manual handling accidents?",
+      "options": [
+        { "id": "a", "text": "Head" },
+        { "id": "b", "text": "Back" },
+        { "id": "c", "text": "Feet" },
+        { "id": "d", "text": "Eyes" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Back injuries, specifically to the lumbar region, are the most common manual handling injuries.",
+      "category": "Manual Handling",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "question": "What does 'LOTO' stand for in industrial safety?",
+      "options": [
+        { "id": "a", "text": "Lift Off, Turn On" },
+        { "id": "b", "text": "Lock Out, Tag Out" },
+        { "id": "c", "text": "Left Only, Turn Out" },
+        { "id": "d", "text": "Light On, Time Off" }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "Lock Out Tag Out is a safety procedure used to ensure that dangerous machines are properly shut off.",
+      "category": "Equipment Safety",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q14",
+      "question": "Which of these substances is most likely to be an asphyxiant?",
+      "options": [
+        { "id": "a", "text": "Nitrogen" },
+        { "id": "b", "text": "Iron" },
+        { "id": "c", "text": "Sugar" },
+        { "id": "d", "text": "Salt" }
+      ],
+      "correctAnswerId": "a",
+      "explanation": "Nitrogen can displace oxygen in the air, leading to asphyxiation.",
+      "category": "Hazardous Substances",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q15",
+      "question": "What is the 'Permit to Work' (PTW) system primarily used for?",
+      "options": [
+        { "id": "a", "text": "To allow any staff member to use the kitchen." },
+        { "id": "b", "text": "To manage high-risk activities like hot work or confined space entry." },
+        { "id": "c", "text": "To track employee clock-in times." },
+        { "id": "d", "text": "To request vacation time." }
+      ],
+      "correctAnswerId": "b",
+      "explanation": "PTW systems provide a formal controlled process for hazardous non-routine tasks.",
+      "category": "Risk Assessment",
+      "difficulty": "hard"
+    }
+  ]
+}

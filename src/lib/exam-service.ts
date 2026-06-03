@@ -12,21 +12,28 @@ export function generateExamSession(config: {
   isTimed: boolean;
   durationMinutes: number;
   difficulty?: Difficulty;
+  category?: string;
 }): ExamSession {
   const allQuestions = getQuestions();
   let filtered = [...allQuestions];
+
+  if (config.category) {
+    filtered = filtered.filter(q => q.category === config.category);
+  }
 
   if (config.difficulty) {
     filtered = filtered.filter(q => q.difficulty === config.difficulty);
   }
 
-  // If we don't have enough difficulty-specific questions, fall back to all
+  // If we don't have enough specific questions, fall back to all but inform the logic
   if (filtered.length < config.count) {
-    filtered = [...allQuestions];
+    // We could potentially log this or handle it, but for now we just take what we have
+    // or fallback if absolutely empty
+    if (filtered.length === 0) filtered = [...allQuestions];
   }
 
   const shuffled = filtered.sort(() => 0.5 - Math.random());
-  const selected = shuffled.slice(0, config.count);
+  const selected = shuffled.slice(0, Math.min(config.count, shuffled.length));
 
   return {
     id: crypto.randomUUID(),
@@ -70,6 +77,6 @@ export function calculateScore(session: ExamSession) {
   return {
     total: session.questions.length,
     correct,
-    percentage: Math.round((correct / session.questions.length) * 100),
+    percentage: session.questions.length > 0 ? Math.round((correct / session.questions.length) * 100) : 0,
   };
 }

@@ -1,22 +1,51 @@
 "use client";
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { ShieldCheck, Clock, BookCheck, Zap, ArrowRight, Target, Award } from 'lucide-react';
+import { ShieldCheck, Clock, BookCheck, Zap, ArrowRight, Target, Award, Moon, Sun, UserCircle } from 'lucide-react';
 
 export default function LandingPage() {
+  const [isDark, setIsDark] = useState(false);
+
+  useEffect(() => {
+    const root = window.document.documentElement;
+    if (isDark) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+  }, [isDark]);
+
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-background">
       {/* Navigation */}
-      <nav className="border-b bg-white/50 backdrop-blur-md sticky top-0 z-50">
+      <nav className="border-b bg-card/50 backdrop-blur-md sticky top-0 z-50">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
               <ShieldCheck className="text-white w-6 h-6" />
             </div>
             <span className="text-xl font-headline font-bold tracking-tight text-primary">HazCert Pro</span>
+          </div>
+
+          <div className="flex items-center gap-4">
+            <Button 
+              variant="ghost" 
+              size="icon" 
+              onClick={() => setIsDark(!isDark)}
+              className="rounded-full"
+            >
+              {isDark ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            </Button>
+            <Button variant="ghost" className="hidden sm:flex items-center gap-2 font-bold">
+              <UserCircle className="w-5 h-5" />
+              Login
+            </Button>
+            <Button variant="ghost" size="icon" className="sm:hidden">
+              <UserCircle className="w-5 h-5" />
+            </Button>
           </div>
         </div>
       </nav>
@@ -42,8 +71,8 @@ export default function LandingPage() {
               Start Mock Exam <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
           </Link>
-          <Link href="/exam?mode=practice" className="flex-1">
-            <Button size="lg" variant="outline" className="w-full h-14 rounded-2xl font-bold text-lg border-2 hover:bg-white shadow-lg">
+          <Link href="/practice" className="flex-1">
+            <Button size="lg" variant="outline" className="w-full h-14 rounded-2xl font-bold text-lg border-2 hover:bg-white dark:hover:bg-muted shadow-lg">
               Practice Mode
             </Button>
           </Link>
@@ -51,7 +80,7 @@ export default function LandingPage() {
 
         {/* Feature Grid */}
         <div className="grid md:grid-cols-3 gap-6 w-full pt-16">
-          <Card className="border-none shadow-md bg-white hover:shadow-xl transition-shadow duration-300">
+          <Card className="border-none shadow-md bg-card hover:shadow-xl transition-all duration-300">
             <CardContent className="p-8 flex flex-col items-center text-center space-y-4">
               <div className="p-3 bg-primary/10 rounded-2xl">
                 <Clock className="w-8 h-8 text-primary" />
@@ -61,7 +90,7 @@ export default function LandingPage() {
             </CardContent>
           </Card>
 
-          <Card className="border-none shadow-md bg-white hover:shadow-xl transition-shadow duration-300">
+          <Card className="border-none shadow-md bg-card hover:shadow-xl transition-all duration-300">
             <CardContent className="p-8 flex flex-col items-center text-center space-y-4">
               <div className="p-3 bg-secondary/10 rounded-2xl">
                 <Target className="w-8 h-8 text-secondary" />
@@ -71,7 +100,7 @@ export default function LandingPage() {
             </CardContent>
           </Card>
 
-          <Card className="border-none shadow-md bg-white hover:shadow-xl transition-shadow duration-300">
+          <Card className="border-none shadow-md bg-card hover:shadow-xl transition-all duration-300">
             <CardContent className="p-8 flex flex-col items-center text-center space-y-4">
               <div className="p-3 bg-primary/10 rounded-2xl">
                 <Award className="w-8 h-8 text-primary" />
@@ -84,7 +113,7 @@ export default function LandingPage() {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 border-t mt-auto">
+      <footer className="py-12 border-t mt-auto bg-card/30">
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
             <div className="w-6 h-6 bg-primary rounded-md flex items-center justify-center">

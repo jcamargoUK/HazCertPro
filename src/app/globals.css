@@ -25,6 +25,28 @@
     --ring: 152 50% 40%;
     --radius: 0.75rem;
   }
+
+  .dark {
+    --background: 152 40% 5%;
+    --foreground: 150 20% 98%;
+    --card: 152 40% 7%;
+    --card-foreground: 150 20% 98%;
+    --popover: 152 40% 7%;
+    --popover-foreground: 150 20% 98%;
+    --primary: 152 50% 50%;
+    --primary-foreground: 150 20% 98%;
+    --secondary: 184 83% 40%;
+    --secondary-foreground: 150 20% 98%;
+    --muted: 152 40% 15%;
+    --muted-foreground: 152 20% 70%;
+    --accent: 184 83% 40%;
+    --accent-foreground: 150 20% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 150 20% 98%;
+    --border: 152 40% 15%;
+    --input: 152 40% 15%;
+    --ring: 152 50% 50%;
+  }
 }
 
 @layer base {
@@ -32,7 +54,7 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground transition-colors duration-300;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-headline;

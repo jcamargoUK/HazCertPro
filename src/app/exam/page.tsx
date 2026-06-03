@@ -19,10 +19,8 @@ import {
   ChevronLeft, 
   ChevronRight, 
   Flag, 
-  CheckCircle, 
   AlertTriangle,
   LayoutGrid,
-  History,
   Home
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -39,7 +37,11 @@ import {
 function ExamContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
+  
   const mode = searchParams.get('mode') || 'timed';
+  const category = searchParams.get('category');
+  const limit = parseInt(searchParams.get('limit') || '40');
+  const time = parseInt(searchParams.get('time') || (mode === 'timed' ? '60' : '15'));
   
   const [session, setSession] = useState<ExamSession | null>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -48,18 +50,20 @@ function ExamContent() {
 
   useEffect(() => {
     const saved = loadSession();
-    if (saved && !saved.isSubmitted) {
+    // Only load saved if it matches the current requested config (rough check)
+    if (saved && !saved.isSubmitted && saved.isTimed === (mode === 'timed' || time > 0)) {
       setSession(saved);
     } else {
       const newSession = generateExamSession({
-        count: 40,
-        isTimed: mode === 'timed',
-        durationMinutes: 60
+        count: limit,
+        isTimed: true, // In practice mode, we are now always providing a time limit option
+        durationMinutes: time,
+        category: category || undefined
       });
       setSession(newSession);
       saveSession(newSession);
     }
-  }, [mode]);
+  }, [mode, category, limit, time]);
 
   if (!session) return null;
 
@@ -101,7 +105,7 @@ function ExamContent() {
   };
 
   const currentQuestion = session.questions[currentIndex];
-  const progress = ((Object.keys(session.answers).length) / session.questions.length) * 100;
+  const progress = session.questions.length > 0 ? ((currentIndex + 1) / session.questions.length) * 100 : 0;
   const answeredCount = Object.keys(session.answers).length;
 
   if (session.isSubmitted) {
@@ -123,7 +127,7 @@ function ExamContent() {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       {/* Persistent Header */}
-      <header className="sticky top-0 z-40 bg-white shadow-sm border-b">
+      <header className="sticky top-0 z-40 bg-card shadow-sm border-b">
         <div className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-3">
@@ -152,7 +156,7 @@ function ExamContent() {
                   Submit
                 </Button>
               </DialogTrigger>
-              <DialogContent className="rounded-2xl">
+              <DialogContent className="rounded-2xl bg-card">
                 <DialogHeader>
                   <DialogTitle className="font-headline text-2xl">Finish Exam?</DialogTitle>
                   <DialogDescription className="text-base pt-2">
@@ -179,51 +183,61 @@ function ExamContent() {
               <span>Progress</span>
               <span>Question {currentIndex + 1} of {session.questions.length}</span>
             </div>
-            <Progress value={((currentIndex + 1) / session.questions.length) * 100} className="h-1.5" />
+            <Progress value={progress} className="h-1.5" />
           </div>
         </div>
       </header>
 
       {/* Main Content Area */}
       <main className="flex-1 container mx-auto px-4 py-8 max-w-3xl">
-        <div className="bg-white rounded-3xl p-6 md:p-10 shadow-xl shadow-primary/5 min-h-[500px] flex flex-col">
-          <QuestionCard 
-            question={currentQuestion} 
-            selectedAnswerId={session.answers[currentQuestion.id]} 
-            onSelect={handleAnswerSelect}
-            isReviewMode={session.completedTime !== undefined}
-          />
+        <div className="bg-card rounded-3xl p-6 md:p-10 shadow-xl shadow-primary/5 min-h-[500px] flex flex-col border">
+          {session.questions.length > 0 ? (
+            <QuestionCard 
+              question={currentQuestion} 
+              selectedAnswerId={session.answers[currentQuestion.id]} 
+              onSelect={handleAnswerSelect}
+              isReviewMode={session.completedTime !== undefined}
+            />
+          ) : (
+            <div className="flex-1 flex flex-col items-center justify-center text-center space-y-4">
+              <AlertTriangle className="w-12 h-12 text-yellow-500" />
+              <p className="text-lg font-bold">No questions found for this selection.</p>
+              <Button onClick={() => router.push('/practice')}>Back to Selection</Button>
+            </div>
+          )}
           
           {/* Question Grid Overlay Toggle */}
-          <div className="mt-auto pt-8 border-t flex items-center justify-between gap-4">
-             <Button 
-               variant="outline" 
-               onClick={() => setShowReviewOverlay(!showReviewOverlay)}
-               className={cn(
-                 "rounded-xl h-12 flex-1 md:flex-none",
-                 showReviewOverlay ? "bg-primary text-white" : ""
-               )}
-             >
-               <LayoutGrid className="w-5 h-5 mr-2" />
-               <span className="hidden md:inline">Grid</span> View
-             </Button>
+          {session.questions.length > 0 && (
+            <div className="mt-auto pt-8 border-t flex items-center justify-between gap-4">
+               <Button 
+                 variant="outline" 
+                 onClick={() => setShowReviewOverlay(!showReviewOverlay)}
+                 className={cn(
+                   "rounded-xl h-12 flex-1 md:flex-none",
+                   showReviewOverlay ? "bg-primary text-white" : ""
+                 )}
+               >
+                 <LayoutGrid className="w-5 h-5 mr-2" />
+                 <span className="hidden md:inline">Grid</span> View
+               </Button>
 
-             <Button 
-               variant="outline" 
-               onClick={toggleMarked}
-               className={cn(
-                 "rounded-xl h-12 flex-1 md:flex-none",
-                 session.markedForReview.includes(currentQuestion.id) ? "border-orange-500 text-orange-600 bg-orange-50" : ""
-               )}
-             >
-               <Flag className={cn("w-5 h-5 mr-2", session.markedForReview.includes(currentQuestion.id) ? "fill-orange-500" : "")} />
-               Mark <span className="hidden md:inline">for Review</span>
-             </Button>
-          </div>
+               <Button 
+                 variant="outline" 
+                 onClick={toggleMarked}
+                 className={cn(
+                   "rounded-xl h-12 flex-1 md:flex-none",
+                   session.markedForReview.includes(currentQuestion.id) ? "border-orange-500 text-orange-600 bg-orange-50 dark:bg-orange-950/20" : ""
+                 )}
+               >
+                 <Flag className={cn("w-5 h-5 mr-2", session.markedForReview.includes(currentQuestion.id) ? "fill-orange-500" : "")} />
+                 Mark <span className="hidden md:inline">for Review</span>
+               </Button>
+            </div>
+          )}
         </div>
 
         {/* Quick Access Grid */}
-        {showReviewOverlay && (
+        {showReviewOverlay && session.questions.length > 0 && (
           <div className="mt-6 grid grid-cols-5 sm:grid-cols-10 gap-2 animate-in fade-in zoom-in-95 duration-200">
             {session.questions.map((q, idx) => (
               <button
@@ -248,7 +262,7 @@ function ExamContent() {
       </main>
 
       {/* Persistent Footer Navigation */}
-      <footer className="sticky bottom-0 bg-white border-t p-4 sm:p-6 shadow-[0_-4px_10px_rgba(0,0,0,0.03)]">
+      <footer className="sticky bottom-0 bg-card border-t p-4 sm:p-6 shadow-[0_-4px_10px_rgba(0,0,0,0.03)]">
         <div className="container mx-auto max-w-3xl flex justify-between items-center gap-4">
           <Button 
             disabled={currentIndex === 0} 
@@ -274,7 +288,7 @@ function ExamContent() {
           </div>
 
           <Button 
-            disabled={currentIndex === session.questions.length - 1} 
+            disabled={session.questions.length === 0 || currentIndex === session.questions.length - 1} 
             onClick={() => {
               setCurrentIndex(currentIndex + 1);
               window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -292,7 +306,7 @@ function ExamContent() {
 export default function ExamPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="min-h-screen flex items-center justify-center bg-background">
         <div className="flex flex-col items-center gap-4">
           <ShieldCheck className="w-12 h-12 text-primary animate-pulse" />
           <p className="text-muted-foreground font-medium">Loading Exam Session...</p>

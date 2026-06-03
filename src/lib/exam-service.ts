@@ -25,15 +25,18 @@ export function generateExamSession(config: {
     filtered = filtered.filter(q => q.difficulty === config.difficulty);
   }
 
-  // If we don't have enough specific questions, fall back to all but inform the logic
   if (filtered.length < config.count) {
-    // We could potentially log this or handle it, but for now we just take what we have
-    // or fallback if absolutely empty
     if (filtered.length === 0) filtered = [...allQuestions];
   }
 
-  const shuffled = filtered.sort(() => 0.5 - Math.random());
-  const selected = shuffled.slice(0, Math.min(config.count, shuffled.length));
+  const shuffledQuestions = filtered.sort(() => 0.5 - Math.random());
+  const selected = shuffledQuestions.slice(0, Math.min(config.count, shuffledQuestions.length)).map(q => {
+    // Shuffle options for each question to prevent bias
+    return {
+      ...q,
+      options: [...q.options].sort(() => Math.random() - 0.5)
+    };
+  });
 
   return {
     id: crypto.randomUUID(),

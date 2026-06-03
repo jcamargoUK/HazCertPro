@@ -42,11 +42,11 @@ export function QuestionCard({ question, selectedAnswerId, onSelect, isReviewMod
         className="grid gap-4"
         disabled={isReviewMode}
       >
-        {question.options.map((option) => {
+        {question.options.map((option, index) => {
           const isCorrect = option.id === question.correctAnswerId;
           const isSelected = option.id === selectedAnswerId;
           
-          let optionStyles = "flex items-center space-x-3 p-4 rounded-xl border-2 transition-all cursor-pointer hover:border-primary/50 bg-white shadow-sm";
+          let optionStyles = "flex items-center space-x-3 p-4 rounded-xl border-2 transition-all cursor-pointer hover:border-primary/50 bg-white dark:bg-card shadow-sm";
           
           if (isSelected) {
             optionStyles = cn(optionStyles, "border-primary bg-primary/5 shadow-md");
@@ -54,7 +54,7 @@ export function QuestionCard({ question, selectedAnswerId, onSelect, isReviewMod
 
           if (isReviewMode) {
             if (isCorrect) {
-              optionStyles = cn(optionStyles, "border-green-500 bg-green-50");
+              optionStyles = cn(optionStyles, "border-green-500 bg-green-50 dark:bg-green-950/20");
             } else if (isSelected) {
               optionStyles = cn(optionStyles, "border-destructive bg-destructive/5");
             }
@@ -70,7 +70,8 @@ export function QuestionCard({ question, selectedAnswerId, onSelect, isReviewMod
                   "flex items-center justify-center w-8 h-8 rounded-full border-2 text-sm font-bold shrink-0",
                   isSelected ? "bg-primary border-primary text-white" : "border-muted text-muted-foreground"
                 )}>
-                  {option.id.toUpperCase()}
+                  {/* Map index to A, B, C, D for consistent visual labels regardless of ID shuffle */}
+                  {String.fromCharCode(65 + index)}
                 </div>
                 <span className="text-base font-medium leading-normal">{option.text}</span>
               </Label>
